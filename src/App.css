@@ -1,0 +1,83 @@
+body {
+  background-color: #ffff64;
+  font-family: Helvetica;
+}
+
+.totalWaves {
+  text-align: center;
+  padding: 50px;
+}
+
+.mainContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 64px;
+}
+
+.gpplsDaily {
+  margin-top: 25px;
+}
+
+.dataContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 600px;
+}
+
+.header {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.wave { 
+  background-color: OldLace;
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.bio {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.waveButton, .vipButton {
+  cursor: pointer;
+  margin-top: 16px;
+  padding: 8px;
+  border: 0;
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
+  background-color: black;
+  border-radius: 5px;
+}
+
+.textBoxContainer {
+  margin-top: 16px;
+  padding: 8px;
+  border: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.textBox {
+  margin-right: 20px;
+  border-radius: 5px;
+}
+
+.connectWalletButton {
+  cursor: pointer;
+  margin-top: 8px;
+  padding: 8px;
+  border: 0;
+  position: fixed;
+  color: black;
+  background-color: #F0F0F0;
+  border-radius: 10px;
+  top: 1%;
+  right: 1%;
+}
